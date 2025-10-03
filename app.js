@@ -16,8 +16,6 @@ while (numerosArray.length > 0) {
     }
   }
   ordenados.push(mayor);
-
-  // quitamos el mayor del arreglo original
   numerosArray.splice(indexMayor, 1);
 }
 
@@ -25,6 +23,7 @@ console.log("Ordenados de mayor a menor:", ordenados);
 let menorMayor = ordenados.slice().reverse();
 
 console.log("ordenados de menor a mayor:",menorMayor);
+
 
 
 
